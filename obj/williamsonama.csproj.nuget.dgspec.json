@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\GitHubFire\\WilliamSonama\\williamsonama.csproj": {}
+    "C:\\GitHubFire\\WS_FirstUserStory\\WilliamSonama\\williamsonama.csproj": {}
   },
   "projects": {
-    "C:\\GitHubFire\\WilliamSonama\\williamsonama.csproj": {
+    "C:\\GitHubFire\\WS_FirstUserStory\\WilliamSonama\\williamsonama.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\GitHubFire\\WilliamSonama\\williamsonama.csproj",
+        "projectUniqueName": "C:\\GitHubFire\\WS_FirstUserStory\\WilliamSonama\\williamsonama.csproj",
         "projectName": "williamsonama",
-        "projectPath": "C:\\GitHubFire\\WilliamSonama\\williamsonama.csproj",
+        "projectPath": "C:\\GitHubFire\\WS_FirstUserStory\\WilliamSonama\\williamsonama.csproj",
         "packagesPath": "C:\\Users\\Mahtab\\.nuget\\packages\\",
-        "outputPath": "C:\\GitHubFire\\WilliamSonama\\obj\\",
+        "outputPath": "C:\\GitHubFire\\WS_FirstUserStory\\WilliamSonama\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
